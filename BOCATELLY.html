@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bocatelly Gourmet</title>
+  <link rel="icon" href="imagenes/bocatellygourmet.png">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <!-- Logo principal -->
+  <img src="imagenes/bocatellygourmet.png" class="imgprincipal" alt="Bocatelly Gourmet">
+
+  <!-- Navegación -->
+  <div class="contenedor-iconos">
+    <a href="#presentacion" class="menuiconos" data-section="presentacion">
+      <img src="imagenes/PresentacionBlanco.png" alt="Presentación">
+      <h2>¿Quiénes somos?</h2>
+    </a>
+    <a href="#menu" class="menuiconos" data-section="menu">
+      <img src="imagenes/PanBlanco.png" alt="Menú">
+      <h2>Nuestro menú</h2>
+    </a>
+    <a href="#pedidos" class="menuiconos" data-section="pedidos">
+      <img src="imagenes/FormularioBlanco.png" alt="Pedidos">
+      <h2>Formulario de Pedido</h2>
+    </a>
+  </div>
+
+  <!-- ================== SECCIONES ================== -->
+
+  <!-- Inicio vacío -->
+  <section id="inicio" class="seccion">
+    <!-- No contiene nada, solo sirve para mostrar pantalla de inicio con el logo y menú -->
+  </section>
+
+  <!-- Presentación -->
+  <section id="presentacion" class="section-quienes seccion" style="display:none">
+    <h1 class="titulo-elegante">¿Quiénes Somos?</h1>
+    <div class="card-texto">
+      <p>Bocatelly Gourmet nace en el año 2012 para atender todas las necesidades del sector de alimentos en las líneas institucionales, cumpliendo y atendiendo a numerosos tipos de negocios y establecimientos como instituciones educativas, casinos, cafeterías, empresas, eventos y catering.</p>
+    </div>
+    <h1 class="titulo-elegante">Visión</h1>
+    <div class="card-texto">
+      <p>Somos una empresa colombiana que desarrolla sus procesos productivos y de comercialización usando materias primas de calidad y procesos de transformación con inspección y control de los productos finales enviados al cliente.</p>
+      <p>En el año 2030 seremos una de las empresas líderes en la producción de productos de panadería, pastelería y catering, con reconocimiento de todos nuestros portafolios y contando con puntos de venta en las principales ciudades del país.</p>
+    </div>
+  </section>
+
+  <!-- Menú -->
+  <section id="menu" class="seccion" style="display:none">
+    <h1 class="titulo-elegante">Nuestro Menú</h1>
+    <nav>
+      <section>
+        <h4>Hojaldres</h4>
+        <ul>
+          <li>Hojaldre de sal</li>
+          <li>Hojaldre de dulce</li>
+        </ul>
+      </section>
+
+      <section>
+        <h4>Tortas y ponques</h4>
+        <ul>
+          <li>Torta zanahoria</li>
+          <li>Torta naranja</li>
+          <li>Torta ahuyama</li>
+          <li>Torta de banano</li>
+          <li>Torta de queso</li>
+          <li>Muffins</li>
+          <li>Cupcakes</li>
+          <li>Tartaleta de fresa</li>
+          <li>Tartaleta de kiwi</li>
+          <li>Tartaleta de cereza</li>
+          <li>Tartaleta de chocolate</li>
+        </ul>
+      </section>
+
+      <section>
+        <h4>Galletería</h4>
+        <ul>
+          <li>Galleta de avena</li>
+          <li>Galleta cookies n' cream</li>
+          <li>Galleta rizada</li>
+          <li>Galleta punta chocolate</li>
+          <li>Galleta chip</li>
+          <li>Galleta ositos</li>
+          <li>Galletas navideñas</li>
+        </ul>
+      </section>
+
+      <section>
+        <h4>De sal</h4>
+        <ul>
+          <li>Pastel de pollo</li> 
+          <li>Pastel de carne</li>
+          <li>Salchicha hojaldrada</li>
+          <li>Palitos de queso</li>
+          <li>Empanada de carne</li>
+          <li>Empanada de pollo</li>
+          <li>Pastel de yuca</li>
+        </ul>
+      </section>
+
+      <section>
+        <h4>De dulce</h4>
+        <ul>
+          <li>Pastel hawaiano</li>
+          <li>Pastel de arequipe</li>
+          <li>Pastel gloria</li>
+          <li>Pastel de bocadillo</li>
+          <li>Croissant bocadillo</li>
+          <li>Croissant arequipe</li>
+        </ul>
+      </section>
+
+      <section>
+        <h4>Especiales</h4>
+        <ul>
+          <li>Lasaña boloñesa</li>
+          <li>Lasaña de pollo</li>
+          <li>Lasaña mixta</li>
+        </ul>
+      </section>
+    </nav>
+  </section>
+
+  <!-- Pedidos -->
+  <section id="pedidos" class="seccion" style="display:none">
+    <h1 class="titulo-elegante">Haz tu Pedido</h1>
+    <form id="pedidoForm">
+      <label for="nombre">Nombre completo</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Tu nombre..." required>
+
+      <label for="telefono">Teléfono</label>
+      <input type="tel" id="telefono" name="telefono" placeholder="Tu número..." required>
+
+      <label for="correo">Correo electrónico</label>
+      <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+
+      <label for="producto">Producto</label>
+      <input type="text" id="producto" name="producto" placeholder="Ej: Torta de zanahoria" required>
+
+      <label for="cantidad">Cantidad</label>
+      <input type="number" id="cantidad" name="cantidad" min="1" required>
+
+      <label for="mensaje">Mensaje adicional</label>
+      <textarea id="mensaje" name="mensaje" rows="4" placeholder="Instrucciones especiales..."></textarea>
+
+      <button type="submit">Enviar Pedido</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
